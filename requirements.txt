@@ -1,0 +1,5 @@
+Flask==2.3.3
+langchain==1.0.3
+langchain-openai==1.0.1
+openai==2.6.1
+Pillow==10.4.0                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             

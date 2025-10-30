@@ -1,0 +1,12 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Chemistry Grader App",
+			"type": "shell",
+			"command": "D:/workspace/ACBAgent/.venv/Scripts/python.exe app.py",
+			"isBackground": true,
+			"group": "build"
+		}
+	]
+}
